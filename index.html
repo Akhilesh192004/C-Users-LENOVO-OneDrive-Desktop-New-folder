@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>  
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Game</title>            
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-stone-100 min-h-screen flex items-center justify-center p-4">
+
+ <div class="conta                                                                                                                                 iner bg-white rounded-2xl shadow-2xl w-full max-w-[500px] overflow-hidden">
+    
+    <div class="screen active p-8 text-center" id="start-screen">
+        <h1 class="text-4xl font-bold text-rose-600 mb-4">Quiz Time!</h1>
+        <p class="text-gray-600 mb-8">Test your knowledge with our fun quiz game.</p>
+        <button id="start-button" class="w-full bg-rose-600 hover:bg-rose-700 text-white font-bold py-3 rounded-xl transition-all">Start Quiz</button>
+    </div>
+
+    <div class="screen p-8" id="quiz-screen">
+        <div class="quiz-header">
+            <div class="flex justify-between text-sm font-medium text-gray-500 mb-4">
+                <span>Question <span id="current-question">1</span> of 5</span>
+                <span>Score: <span id="score">0</span></span>
+            </div>
+            
+            <h2 id="question-text" class="text-xl font-bold text-gray-800 mb-6 leading-tight">Question goes here</h2>
+            
+            <div id="answers-container" class="flex flex-col gap-3 mb-6">
+                </div>
+
+            <div class="w-full bg-gray-200 rounded-full h-2">
+                <div id="progress" class="bg-rose-600 h-2 rounded-full transition-all duration-500" style="width: 20%"></div>
+            </div>
+        </div>
+    </div>
+
+    <div id="result-screen" class="screen p-8 text-center">
+        <h1 class="text-3xl font-bold text-gray-800 mb-2">Quiz Result</h1>
+        <div class="result-info mb-6">
+            <p class="text-lg text-gray-600">Your Score: <span id="final-score" class="font-bold text-rose-600">0</span> out of <span id="max-score" class="font-bold">5</span></p>
+        </div>  
+        <div id="result-message" class="text-xl font-medium text-emerald-600 mb-8">Good Job!</div>  
+        <button id="restart-btn" class="w-full bg-gray-800 hover:bg-black text-white font-bold py-3 rounded-xl transition-all">Restart Quiz</button>
+    </div>
+
+ </div>
+
+ <script src="script.js"></script>
+</body>
+</html>
